@@ -24,12 +24,21 @@ public class Player : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        DontDestroyOnLoad(gameObject);
+
+        rb = GetComponent<Rigidbody2D>();
+        MoveAction = InputSystem.actions.FindAction("Move");
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        Move();
+    }
+
+    private void Move()
+    {
+        MoveValue = MoveAction.ReadValue<Vector2>();
+        rb.linearVelocity = MoveValue * MoveSpeed;
     }
 }
