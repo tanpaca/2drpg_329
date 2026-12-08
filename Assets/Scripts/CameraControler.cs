@@ -18,6 +18,7 @@ public class CameraControler : MonoBehaviour
     void Start()
     {
         cam = Camera.main;
+        target = MapManager.instance.Player.transform; //Auto Bring PLayer
     }
 
     // Update is called once per frame
