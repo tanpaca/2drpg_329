@@ -44,9 +44,6 @@ TagManager:
   - name: BackGround
     uniqueID: 719262465
     locked: 0
-  - name: GroundDecore
-    uniqueID: 1193940879
-    locked: 0
   - name: Player
     uniqueID: 3776789479
     locked: 0
