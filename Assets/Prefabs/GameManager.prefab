@@ -122,3 +122,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MapManager
   player: {fileID: 0}
   theMap: {fileID: 0}
+  playerPrefab: {fileID: 5248035121135617060, guid: 94f30193b6dee4645a259874dd31f89b, type: 3}
