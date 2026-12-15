@@ -16,6 +16,9 @@ public class Player : MonoBehaviour
     private int MoveSpeed;
     public static Player instance;
 
+    [SerializeField]
+    private Animator anim;
+
     private void Awake()
     {
         instance = this;
@@ -28,6 +31,8 @@ public class Player : MonoBehaviour
 
         rb = GetComponent<Rigidbody2D>();
         MoveAction = InputSystem.actions.FindAction("Move");
+
+        anim = GetComponent<Animator>();
     }
 
     // Update is called once per frame
@@ -40,6 +45,15 @@ public class Player : MonoBehaviour
     {
         MoveValue = MoveAction.ReadValue<Vector2>();
         rb.linearVelocity = MoveValue * MoveSpeed;
+
+        anim.SetFloat("MoveX", MoveValue.x);
+        anim.SetFloat("MoveY", MoveValue.y);
+
+        if(MoveValue.x == -1f || MoveValue.x == 1f || MoveValue.y == -1f || MoveValue.y == 1f)
+        {
+            anim.SetFloat("LastMoveX", MoveValue.x);
+            anim.SetFloat("LastMoveY", MoveValue.y);
+        }    
 
         ClampPosition();
     }
