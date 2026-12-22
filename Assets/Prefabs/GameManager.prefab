@@ -127,6 +127,10 @@ MonoBehaviour:
   theMap: {fileID: 0}
   playerPrefab: {fileID: 5248035121135617060, guid: 94f30193b6dee4645a259874dd31f89b, type: 3}
   areaExits: []
+  heroes:
+  - {fileID: 4176371336636932152}
+  - {fileID: 5226123966377305868}
+  - {fileID: 1811810802138046765}
 --- !u!1001 &77752877937786330
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -137,7 +141,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4810206523248267065, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
       propertyPath: m_Name
-      value: Hero (1)
+      value: Hero _Rocky
       objectReference: {fileID: 0}
     - target: {fileID: 5301537044645665494, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
       propertyPath: heroName
@@ -192,6 +196,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
+--- !u!114 &5226123966377305868 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5301537044645665494, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
+  m_PrefabInstance: {fileID: 77752877937786330}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 508055f7320f27b439a0409426a9f01e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hero
 --- !u!4 &7970199789808597227 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8038905197932692785, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
@@ -207,11 +222,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4810206523248267065, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
       propertyPath: m_Name
-      value: Hero (2)
+      value: Hero _None
       objectReference: {fileID: 0}
     - target: {fileID: 4810206523248267065, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5301537044645665494, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
+      propertyPath: heroName
+      value: None
       objectReference: {fileID: 0}
     - target: {fileID: 8038905197932692785, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
       propertyPath: m_LocalPosition.x
@@ -258,6 +277,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
+--- !u!114 &1811810802138046765 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5301537044645665494, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
+  m_PrefabInstance: {fileID: 5815853051089173499}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 508055f7320f27b439a0409426a9f01e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hero
 --- !u!4 &4555921154285207242 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8038905197932692785, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
@@ -273,7 +303,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4810206523248267065, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
       propertyPath: m_Name
-      value: Hero
+      value: Hero_Player
       objectReference: {fileID: 0}
     - target: {fileID: 5301537044645665494, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
       propertyPath: heroName
@@ -333,3 +363,14 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8038905197932692785, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
   m_PrefabInstance: {fileID: 8099623049767418606}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &4176371336636932152 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5301537044645665494, guid: 0feae147f3d4da04a94333788a5eb7ea, type: 3}
+  m_PrefabInstance: {fileID: 8099623049767418606}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 508055f7320f27b439a0409426a9f01e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hero
