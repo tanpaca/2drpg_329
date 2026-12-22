@@ -54,6 +54,8 @@ public class Hero : MonoBehaviour
     private Sprite charImage;
     public Sprite CharImage { get { return charImage; } set { charImage = value; } }
 
+    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
