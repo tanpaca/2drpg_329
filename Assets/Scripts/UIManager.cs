@@ -37,7 +37,7 @@ public class UIManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        ToggleMainPanel(false);
     }
 
     // Update is called once per frame
@@ -63,7 +63,7 @@ public class UIManager : MonoBehaviour
 
         for (int i = 0; i < heroStatsPanel.Length; i++)
         {
-            if (i < heroes.Length)
+            if (heroes[i].gameObject.activeInHierarchy)
             {
                 heroStatsPanel[i].SetActive(true);
 
